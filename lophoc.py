@@ -2,6 +2,8 @@ from typing import Dict
 
 lop_hoc = {}
 
+n = int(input("Nhập vào số sinh viên: "))
+
 def save_data_to_file(data: Dict) -> None:
     # override write ( lost old data )
     try:
